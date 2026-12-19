@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Claude Approve</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="watch-stage">
+        <main class="app" id="app">
+            <section id="idle-screen" class="screen idle-screen">
+                <div class="idle-mark" aria-hidden="true">&#10003;</div>
+                <h1 class="idle-title">No pending requests</h1>
+                <p class="idle-subtitle">Claude Approve</p>
+                <div class="idle-status">
+                    <span id="status-dot" class="status-dot offline"></span>
+                    <span id="status-text">Connecting...</span>
+                </div>
+                <div class="last-poll">Last poll <span id="last-poll">--:--:--</span></div>
+            </section>
+
+            <section id="request-screen" class="screen request-screen hidden">
+                <div class="request-top">
+                    <span id="counter" class="counter hidden">1 of 1</span>
+                    <span id="countdown" class="countdown">120s left</span>
+                </div>
+                <div class="tool-block">
+                    <div class="eyebrow">CLAUDE CODE REQUESTS</div>
+                    <div id="tool-name" class="tool-name">Bash</div>
+                </div>
+                <div id="summary-box" class="summary-box" tabindex="0" aria-label="Permission request details">
+                    <pre id="summary" class="summary"></pre>
+                </div>
+                <div class="meta-row">
+                    <span class="meta-label">cwd</span>
+                    <span id="cwd" class="cwd"></span>
+                </div>
+                <div class="actions">
+                    <button id="deny-btn" class="btn btn-deny" type="button">Deny</button>
+                    <button id="approve-btn" class="btn btn-approve" type="button">Approve</button>
+                </div>
+            </section>
+
+            <div id="feedback" class="feedback hidden" role="status" aria-live="polite">
+                <div id="feedback-icon" class="feedback-icon" aria-hidden="true"></div>
+                <div id="feedback-text" class="feedback-text"></div>
+            </div>
+
+            <div id="error-toast" class="error-toast hidden" role="alert">
+                <span id="error-text"></span>
+            </div>
+        </main>
+    </div>
+    <script src="js/config.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

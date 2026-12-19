@@ -1,0 +1,7 @@
+{
+  "relay_url": "http://127.0.0.1:8787",
+  "token": "CHANGE-ME-long-random-string",
+  "hook_wait_seconds": 75,
+  "bind_host": "0.0.0.0",
+  "bind_port": 8787
+}

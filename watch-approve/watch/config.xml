@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets"
+        xmlns:tizen="http://tizen.org/ns/widgets"
+        id="http://watchapprove.local/"
+        version="1.0.0"
+        viewmodes="maximized">
+    <tizen:application id="WtchAprv01.WatchApprove"
+                       package="WtchAprv01"
+                       required_version="5.5"/>
+    <content src="index.html"/>
+    <feature name="http://tizen.org/feature/screen.size.normal.360"/>
+    <icon src="icon.png"/>
+    <name>Claude Approve</name>
+    <access origin="*" subdomains="true"/>
+    <tizen:privilege name="http://tizen.org/privilege/internet"/>
+    <tizen:privilege name="http://tizen.org/privilege/power"/>
+    <tizen:privilege name="http://tizen.org/privilege/haptic"/>
+    <tizen:profile name="wearable"/>
+    <tizen:setting background-support="enable"
+                   encryption="disable"
+                   hwkey-event="enable"/>
+</widget>

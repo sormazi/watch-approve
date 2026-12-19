@@ -1,0 +1,13 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Tizen Studio build output and packages
+watch/.buildResult/
+watch/.sign/
+*.wgt
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
